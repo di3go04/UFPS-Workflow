@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UFPS - Portal Institucional Optimizado</title>
+    <!-- CSS Puro, Sin frameworks pesados -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Superior -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-links">
+                <a href="https://ww2.ufps.edu.co/universidad/correo-institucional/24" target="_blank"><i class="fas fa-envelope"></i> Correo Institucional</a>
+                <a href="https://biblioteca.ufps.edu.co/" target="_blank"><i class="fas fa-book"></i> Biblioteca</a>
+                <a href="https://ww2.ufps.edu.co/universidad/transparencia" target="_blank"><i class="fas fa-info-circle"></i> Transparencia</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navegación Principal (Mega Menú) -->
+    <header class="main-header">
+        <div class="container header-inner">
+            <a href="#" class="logo-link">
+                <!-- Soporte Retina/4K con srcset -->
+                <img src="https://res.cloudinary.com/dkctv9kqz/image/upload/v1776821361/descarga_jz9cim.png" 
+                     srcset="https://res.cloudinary.com/dkctv9kqz/image/upload/v1776821361/descarga_jz9cim.png 1x, 
+                             https://res.cloudinary.com/dkctv9kqz/image/upload/v1776821361/descarga_jz9cim.png 2x" 
+                     alt="Logo UFPS" class="main-logo">
+            </a>
+            
+            <nav class="mega-menu-nav">
+                <ul class="nav-list">
+                    <li class="nav-item has-dropdown">
+                        <a href="#">Academia <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="https://ww2.ufps.edu.co/oferta-academica/pregrado">Pregrado</a>
+                            <a href="https://ww2.ufps.edu.co/oferta-academica/postgrado">Posgrado</a>
+                        </div>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#">Investigación <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="https://ww2.ufps.edu.co/vicerrectoria/vicerrectoria-asistente-de-investigacion-y-extension">Grupos y Semilleros</a>
+                            <a href="https://revistas.ufps.edu.co/">Revistas Científicas</a>
+                        </div>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#">Extensión <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="https://ww2.ufps.edu.co/vicerrectoria/vicerrectoria-asistente-de-investigacion-y-extension/122">Proyectos Comunitarios</a>
+                        </div>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#">Estudiantes <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="https://divisist2.ufps.edu.co/">SIAAA</a>
+                            <a href="https://ww2.ufps.edu.co/universidad/bienestar-universitario/138">Bienestar Universitario</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Slider Rápido -->
+        <section class="hero-slider">
+            <div id="slider" class="slider-track">
+                <div class="slide">
+                    <img src="https://ww2.ufps.edu.co/public/imagenes/carrusel/8fa10065e15bfba44265cc8f2a99ba9f.jpg" alt="Campus UFPS">
+                    <div class="slide-content">
+                        <h2>Bienvenidos a la UFPS</h2>
+                        <p>Acreditación Institucional de Alta Calidad</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://ww2.ufps.edu.co/public/imagenes/carrusel/b4f971b31522f790cf18dfab1d16688b.jpg" alt="Investigación">
+                    <div class="slide-content">
+                        <h2>Excelencia Académica</h2>
+                        <p>Comprometidos con la región</p>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+        </section>
+
+        <!-- Accesos Directos (Iconos SVG limpios) -->
+        <section class="quick-access">
+            <div class="container quick-access-grid">
+                <a href="#" class="quick-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                    <span>Grados</span>
+                </a>
+                <a href="#" class="quick-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Calendario Académico</span>
+                </a>
+                <a href="#" class="quick-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    <span>Campus Virtual</span>
+                </a>
+                <a href="#" class="quick-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    <span>Normatividad</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Módulo SAU con Inteligencia Artificial (Floating Labels) -->
+        <section class="sau-section">
+            <div class="container sau-container">
+                <div class="sau-header">
+                    <h2>Sistema de Atención al Usuario (SAU)</h2>
+                    <p>Gestiona tus solicitudes rápidamente. Nuestra IA procesará tu requerimiento de manera automática.</p>
+                </div>
+                
+                <!-- Guía de Pasos -->
+                <div class="sau-guide-grid">
+                    <div class="guide-step">
+                        <i class="fas fa-id-card"></i>
+                        <h3>Paso 1: Identificación</h3>
+                        <p>Ingresa tus datos personales y tu correo institucional para que la IA valide tu identidad.</p>
+                    </div>
+                    <div class="guide-step">
+                        <i class="fas fa-file-alt"></i>
+                        <h3>Paso 2: Solicitud</h3>
+                        <p>Escribe detalladamente qué documento o información necesitas en el campo de mensaje.</p>
+                    </div>
+                    <div class="guide-step">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <h3>Paso 3: Recepción</h3>
+                        <p>Nuestro sistema procesará la solicitud y enviará el PDF oficial a tu correo en menos de 1 minuto.</p>
+                    </div>
+                </div>
+
+                <div class="sau-card">
+                    <form id="sauForm" class="floating-form">
+                        <div class="form-grid">
+                            <div class="floating-group">
+                                <!-- El input va primero para la lógica CSS :placeholder-shown -->
+                                <input type="text" id="nombre" name="nombre" class="floating-input" placeholder=" " required>
+                                <label for="nombre" class="floating-label">Nombre Completo</label>
+                            </div>
+                            
+                            <div class="floating-group has-tooltip" data-tooltip="Usa preferiblemente tu correo @ufps.edu.co">
+                                <input type="email" id="correo" name="correo" class="floating-input" placeholder=" " required>
+                                <label for="correo" class="floating-label">Correo Institucional</label>
+                            </div>
+                        </div>
+
+                        <div class="floating-group has-tooltip" data-tooltip="Ingresa los números sin puntos ni comas">
+                            <input type="number" id="cedula" name="cedula" class="floating-input" placeholder=" " required>
+                            <label for="cedula" class="floating-label">Cédula de Ciudadanía</label>
+                        </div>
+                        
+                        <div class="tramite-selector">
+                            <label class="section-label">Tipo de Trámite</label>
+                            <div class="tramite-cards">
+                                <div class="tramite-card" data-value="duda_academica">
+                                    <i class="fas fa-question-circle"></i>
+                                    <span>Duda Académica</span>
+                                </div>
+                                <div class="tramite-card" data-value="certificado">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>Certificado Académico</span>
+                                </div>
+                                <div class="tramite-card" data-value="problema_plataforma">
+                                    <i class="fas fa-laptop-code"></i>
+                                    <span>Problema de Plataforma</span>
+                                </div>
+                                <div class="tramite-card" data-value="felicitacion">
+                                    <i class="fas fa-star"></i>
+                                    <span>Felicitación</span>
+                                </div>
+                            </div>
+                            <input type="hidden" id="categoria" name="categoria" required>
+                        </div>
+
+                        <div class="floating-group">
+                            <textarea id="mensaje" name="mensaje" rows="3" class="floating-input textarea-input" placeholder=" " required></textarea>
+                            <label for="mensaje" class="floating-label">Mensaje o Detalles</label>
+                        </div>
+
+                        <div id="formAlert" class="form-alert"></div>
+
+                        <button type="submit" id="submitBtn" class="submit-btn" disabled>
+                            <span class="btn-text">Enviar Solicitud</span>
+                            <span class="spinner"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Completo -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Ubicación</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Gran Colombia No. 12E-96 Barrio Colsag</p>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.062066847841!2d-72.49896008522363!3d7.888568694317131!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e66459ce7afc27f%3A0xc023bc6c07ab0a72!2sUniversidad%20Francisco%20de%20Paula%20Santander!5e0!3m2!1ses!2sco!4v1689283737604!5m2!1ses!2sco" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> San José de Cúcuta - Colombia</li>
+                    <li><i class="fas fa-phone-alt"></i> Línea Gratuita: 018000 121022</li>
+                    <li><i class="fas fa-envelope"></i> oficinadeprensa@ufps.edu.co</li>
+                </ul>
+                
+                <h3 class="mt-4">Redes Sociales</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col institutional">
+                <h3>Institucional</h3>
+                <img src="https://res.cloudinary.com/dkctv9kqz/image/upload/v1776821361/descarga_jz9cim.png" alt="Logo UFPS" class="footer-logo">
+                <div class="mineducacion-badge">
+                    <strong>Vigilada Mineducación</strong>
+                    <p>Institución sujeta a inspección y vigilancia.</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Universidad Francisco de Paula Santander. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>¡Solicitud Procesada!</h3>
+            <p>Procesando certificado... revisa tu bandeja de entrada en 30 segundos.</p>
+            <button id="closeModalBtn" class="modal-btn">Entendido</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
